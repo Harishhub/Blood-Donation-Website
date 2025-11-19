@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BloodCare - Blood Donation & Emergency Request System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-droplet"></i>
+                    <span>BloodCare</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#donate">Donate</a></li>
+                    <li><a href="#request">Request Blood</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Save Lives with Every Drop</h1>
+            <p class="hero-subtitle">Join our community of blood donors and help those in need during emergencies</p>
+            <div class="hero-buttons">
+                <a href="#donate" class="btn btn-primary">Become a Donor</a>
+                <a href="#request" class="btn btn-secondary">Request Blood</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-illustration">
+                <i class="fas fa-heart"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Why Donate Blood?</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Save Lives</h3>
+                    <p>Every donation can save up to 3 lives. Your blood can make a critical difference in someone's life.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Community Impact</h3>
+                    <p>Join thousands of donors making a real difference in emergency situations and medical procedures.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Health Benefits</h3>
+                    <p>Regular donors often experience improved cardiovascular health and increased energy levels.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Quick Process</h3>
+                    <p>The entire donation process takes only 45 minutes and is completely safe and painless.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blood Types Section -->
+    <section class="blood-types">
+        <div class="container">
+            <h2 class="section-title">Blood Types & Compatibility</h2>
+            <div class="blood-types-grid">
+                <div class="blood-type-card o-positive">
+                    <div class="blood-type-letter">O+</div>
+                    <p>Universal Donor</p>
+                </div>
+                <div class="blood-type-card o-negative">
+                    <div class="blood-type-letter">O-</div>
+                    <p>Universal Donor</p>
+                </div>
+                <div class="blood-type-card a-positive">
+                    <div class="blood-type-letter">A+</div>
+                    <p>Common Type</p>
+                </div>
+                <div class="blood-type-card a-negative">
+                    <div class="blood-type-letter">A-</div>
+                    <p>Less Common</p>
+                </div>
+                <div class="blood-type-card b-positive">
+                    <div class="blood-type-letter">B+</div>
+                    <p>Common Type</p>
+                </div>
+                <div class="blood-type-card b-negative">
+                    <div class="blood-type-letter">B-</div>
+                    <p>Less Common</p>
+                </div>
+                <div class="blood-type-card ab-positive">
+                    <div class="blood-type-letter">AB+</div>
+                    <p>Universal Recipient</p>
+                </div>
+                <div class="blood-type-card ab-negative">
+                    <div class="blood-type-letter">AB-</div>
+                    <p>Rare Type</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donate Section -->
+    <section id="donate" class="donate">
+        <div class="container">
+            <h2 class="section-title">Register as a Donor</h2>
+            <div class="donate-container">
+                <div class="donate-info">
+                    <h3>Donation Requirements</h3>
+                    <ul class="requirements-list">
+                        <li><i class="fas fa-check"></i> Age: 18-65 years</li>
+                        <li><i class="fas fa-check"></i> Weight: Minimum 50 kg (110 lbs)</li>
+                        <li><i class="fas fa-check"></i> Good health with no recent illness</li>
+                        <li><i class="fas fa-check"></i> Not pregnant or nursing</li>
+                        <li><i class="fas fa-check"></i> Valid ID required</li>
+                        <li><i class="fas fa-check"></i> Can donate every 3 months</li>
+                    </ul>
+                </div>
+
+                <form class="donate-form" id="donateForm">
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" name="fullName" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bloodType">Blood Type *</label>
+                        <select id="bloodType" name="bloodType" required>
+                            <option value="">Select Your Blood Type</option>
+                            <option value="O+">O+</option>
+                            <option value="O-">O-</option>
+                            <option value="A+">A+</option>
+                            <option value="A-">A-</option>
+                            <option value="B+">B+</option>
+                            <option value="B-">B-</option>
+                            <option value="AB+">AB+</option>
+                            <option value="AB-">AB-</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="dob">Date of Birth *</label>
+                        <input type="date" id="dob" name="dob" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="city">City *</label>
+                        <input type="text" id="city" name="city" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" name="agreeTerms" required>
+                            I agree to the terms and conditions
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Register as Donor</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Request Blood Section -->
+    <section id="request" class="request-blood">
+        <div class="container">
+            <h2 class="section-title">Request Blood in Emergency</h2>
+            <p class="section-subtitle">Fill out the form below if you need blood urgently. Our system will match you with nearby donors.</p>
+
+            <div class="request-container">
+                <form class="request-form" id="requestForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="patientName">Patient Name *</label>
+                            <input type="text" id="patientName" name="patientName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="requestBloodType">Blood Type Needed *</label>
+                            <select id="requestBloodType" name="requestBloodType" required>
+                                <option value="">Select Blood Type</option>
+                                <option value="O+">O+</option>
+                                <option value="O-">O-</option>
+                                <option value="A+">A+</option>
+                                <option value="A-">A-</option>
+                                <option value="B+">B+</option>
+                                <option value="B-">B-</option>
+                                <option value="AB+">AB+</option>
+                                <option value="AB-">AB-</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="units">Units Required *</label>
+                            <input type="number" id="units" name="units" min="1" max="10" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="urgency">Urgency Level *</label>
+                            <select id="urgency" name="urgency" required>
+                                <option value="">Select Level</option>
+                                <option value="critical">Critical (Within 1 hour)</option>
+                                <option value="high">High (Within 4 hours)</option>
+                                <option value="moderate">Moderate (Within 24 hours)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="hospital">Hospital Name *</label>
+                        <input type="text" id="hospital" name="hospital" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactPerson">Contact Person *</label>
+                        <input type="text" id="contactPerson" name="contactPerson" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactPhone">Contact Phone *</label>
+                        <input type="tel" id="contactPhone" name="contactPhone" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="location">Hospital Location *</label>
+                        <input type="text" id="location" name="location" placeholder="City, Address" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notes">Additional Notes</label>
+                        <textarea id="notes" name="notes" rows="3" placeholder="Any additional information..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-urgent">
+                        <i class="fas fa-exclamation-circle"></i> Submit Emergency Request
+                    </button>
+                </form>
+
+                <div class="request-info">
+                    <h3>How It Works</h3>
+                    <div class="info-step">
+                        <div class="step-number">1</div>
+                        <div>
+                            <h4>Submit Request</h4>
+                            <p>Fill out the emergency blood request form with all required details.</p>
+                        </div>
+                    </div>
+                    <div class="info-step">
+                        <div class="step-number">2</div>
+                        <div>
+                            <h4>Instant Matching</h4>
+                            <p>Our system instantly matches your request with available donors in your area.</p>
+                        </div>
+                    </div>
+                    <div class="info-step">
+                        <div class="step-number">3</div>
+                        <div>
+                            <h4>Quick Notification</h4>
+                            <p>Matched donors are notified immediately and can respond within minutes.</p>
+                        </div>
+                    </div>
+                    <div class="info-step">
+                        <div class="step-number">4</div>
+                        <div>
+                            <h4>Blood Delivery</h4>
+                            <p>Blood is collected and delivered to your hospital as quickly as possible.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="statistics">
+        <div class="container">
+            <div class="stat-card">
+                <h3>50,000+</h3>
+                <p>Active Donors</p>
+            </div>
+            <div class="stat-card">
+                <h3>15,000+</h3>
+                <p>Lives Saved</p>
+            </div>
+            <div class="stat-card">
+                <h3>250+</h3>
+                <p>Partner Hospitals</p>
+            </div>
+            <div class="stat-card">
+                <h3>24/7</h3>
+                <p>Emergency Support</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Emergency Hotline</h4>
+                            <p>+1 (800) BLOOD-911</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>info@bloodcare.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>123 Health Center Lane, Medical District</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>24/7 Available for Emergencies</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>BloodCare</h3>
+                    <p>Connecting lifesavers with those in need. Every drop counts.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#donate">Donate</a></li>
+                        <li><a href="#request">Request</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 BloodCare. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body">
+                <i class="fas fa-check-circle"></i>
+                <h2>Success!</h2>
+                <p id="modalMessage">Your request has been submitted successfully.</p>
+                <button class="btn btn-primary" onclick="closeModal()">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
